@@ -31,6 +31,9 @@
 
 ## 💻 Hardware & System Specifications
 
+
+
+
 <div align="center">
 <table>
   <tr>
